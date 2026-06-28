@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Calculate the sum of all numeric values in a marks object</h1>
+    <script>
+        let marks = {
+            java: 90,
+            mic: 85,
+            dcn: 88
+        };
+        let sum = 0;
+
+        for(let key in marks){
+            sum += marks[key];
+        }
+        console.log("Total marks:", sum);
+    </script>
+</body>
+</html>

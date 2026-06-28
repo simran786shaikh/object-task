@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Find the highest score and the corresponding student's name in a scores object</h1>
+    <script>
+        let scores = {
+            simran: 95,
+            Anu: 90,
+            Divya: 85,
+            Shreeja: 92
+        };
+        let highestScore = 0;
+        let topper = "";
+        for (let student in scores){
+            if(scores[student] > highestScore){
+                highestScore = scores[student];
+                topper = student;
+            }
+        }
+        console.log("Topper:", topper);
+        console.log("highest Score: ",highestScore );
+    </script>
+</body>
+</html>
